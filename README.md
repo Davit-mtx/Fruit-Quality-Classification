@@ -20,7 +20,7 @@ Model machine learning untuk memprediksi kualitas buah dari 7 fitur: Size, Weigh
 | `Data/test.csv` | 1.200 baris tanpa label |
 | `Data/sample_submission.csv` | contoh format pengumpulan |
 
-Sampel baris yang diperiksa cocok dengan dataset publik [Apple Quality di Kaggle](https://www.kaggle.com/datasets/nelgiriyewithana/apple-quality). File di repository ini sudah terbagi menjadi train dan test.
+Sumber data: [Apple Quality (Kaggle)](https://www.kaggle.com/datasets/nelgiriyewithana/apple-quality). File di repository ini sudah terbagi menjadi train (2.800) dan test (1.200).
 
 Pemeriksaan data:
 - Tidak ada missing value maupun duplikat fitur, dan tidak ada baris test yang identik dengan train.
